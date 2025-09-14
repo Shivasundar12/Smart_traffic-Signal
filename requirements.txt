@@ -1,0 +1,12 @@
+# Top-level Python requirements for local ML tooling and training
+# These are the same as `ml/requirements.txt` with minimal additions.
+numpy>=1.26
+scikit-learn>=1.4
+onnx>=1.16
+onnxruntime>=1.19
+skl2onnx>=1.17
+pandas>=2.0
+# Optional (for experimentation):
+# jupyter
+# matplotlib
+# seaborn

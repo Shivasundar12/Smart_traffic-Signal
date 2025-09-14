@@ -1,0 +1,7 @@
+numpy>=1.26
+scikit-learn>=1.4
+onnx>=1.16
+onnxruntime>=1.19
+skl2onnx>=1.17
+pandas>=2.0
+
